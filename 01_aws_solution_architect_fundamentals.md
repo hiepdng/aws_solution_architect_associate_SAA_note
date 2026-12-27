@@ -1319,7 +1319,8 @@ Choose 1.
  B. Cost‍‌‍‌‌‍ Optimization  
  C. Performance‍‌‍‍‌‍‍‌ Efficiency  
  D. Operational‌‍‌‍‌‌‍ Excellence  
-<details markdown=1><summary markdown='span'>Answer</summary>
+<details markdown=1><summary markdown='span'>Answer</summary>  
+  
   Correct answer: C<br>
   **Rationale:**<br>
   The‍‌‍‍‍‍ Performance‌‌‌‍ Efficiency‌‌‌‍ pillar‌‍ focuses‍‍ on‌‍ using‍‍‍ computing‍‍ resources‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‌‍‌‌‍‌‌‌‌‌‌‍‌‌‍‍‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‍‌‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‌‌‌‌‍‌‌‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‍‍‍‍‍‌‌‍‌ efficiently‌‌‍ to‌‌ meet‍‌ system‌‍‌‌ requirements‍‍‌‌‍‌ and‍‌ maintain‌‌‍ that‌‍ efficiency‍‍‌‌‌‍‍ as‍‍ demand‍‍ changes‌ and‍‌ technologies‍‍‍‌‍ evolve.‌‌‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‌‍‌‌‍‌‌‌‌‌‌‍‌‌‍‍‌‍ ‍‌‌‍‍‍‍‍‌‍‌‍‌‍‌‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‌‌‌‍‌‌‍‍‍‍‍‌‍‍‍‌‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‍‍‌‍‌‌‌‌‌‍‌‌‌‌‍‍‌‍‍‌‌‌‌‌‌‍‍‌‍‌‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‍‍‍‍‍‌‌‍‍‍‍‌‌‌‌‍‌‌‍‌‌‌‌‌‍‌‌‍‍‌‍‌‌‍‍‍‍‍‍‌‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‌‍‍‍‍‌‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‍‌‍‌‍‍‍‍‍‌‍ 
@@ -1333,7 +1334,7 @@ Choose 1.
  B. AWS‍‌‌‌‌‍‌ Cost‍‍‍‍‍ Explorer  
  C. AWS‍‌‌‌‌‌‍ Well-Architected‍‍ Tool  
  D. AWS‌‍‍‍‍‌‌ Trusted‌‍‍‌ Advisor  
-<details markdown=2><summary markdown='span'>Answer</summary>
+<details markdown=2><summary markdown='span'>Answer</summary>  
   Correct answer: C<br>
   **Rationale:**<br>
   The‌‌‌‍‍ AWS‍‍‍‌ Well-Architected‌‍‍‍ Tool‌‍‍‌ is‌ the‍ correct‌‌ answer.‍‌ It‍‌‌‌ is‌‍‌‍ specifically‍‍‌‌ designed‌ to‍‌‌‍ help‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‍‌‌‍‌‌‍‍‌‍‌‍‌‍‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‌‌‌‍‌‌‍‍‍‌‌‌‌‌‌‌‍‍‍‌‍‍‍‍‌‍‍‍‍‌‍‌ users‌‍‌ review‍‌‌ the‌ state‍‌‌‍‌ of‍‍‍ their‌‌‌‍ workloads‍‌ and‌‌ compare‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‍‍‍‌‌‍‌‌‍‍‌‍‌‍‌‍‍‌‍‍‌‌‌‌‍‌‌‍‍‍‌‍‍‌‍‍‌‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‍‍‍‍‌‌‌‍‌‌‌‍‌‍‍‍‌‌‌‌‍‌‍‍ them‌‌‍‍ against‌‌‌ the‍‌ latest‌‌‍‍ AWS‍‌‌‍‍‌ architectural‍‌‌‍‌ best‌‌‍‍ practices.‌‌‍‍‍‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‌‍‌‍‌‌‍‌‍‍‍‍‍‍‌‍‌‌‍‍‍‍‍‌‌‍‌‍‍‌‍‌‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‌‌‌‍‍‍‌‍‍‍‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‍‍‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‍‍‌‌‌‌‌‍‍‍‍‍‌  
@@ -1347,7 +1348,7 @@ Choose 1.
  B. Regions‍‌‌‌‍‌‍ are‌ single‍‍‌ data‌‌ centers,‍‍ while‍‍ Availability‍‌‌‌ Zones‍‌‍ are groups‍ of‍‌ geographically‌‍‌‌ dispersed‍‌‌ data‍‍‍ centers.  
  C. Regions‌‌‌‍‌ contain‍ multiple‌‌‍‍ Availability‌‌‌‌‌ Zones,‌‍‌‌ each‍‌‌ being‌‍ an‌‍‍‍‌ isolated‌ location‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‌‌‌‍‌‍‍‍‍‌‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‌‍‌‍‌‍‌‌‌‍‍‌‌‍‌‌‌‌‌‍‍‍‍‍‌‌‌‍‌‌‍‍‍‌‌‌‌‌‌‌‍‌‍‌‌‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‍‍‍‌‍‍‍‍‌‍‍‌‌‌‍‌‌‍‌‌‍‍‌‍‍‌‍‌‍‌‌‌ within‍‍‍ the‍‌ Region.  
  D. Regions‌‍‌‌‍ and‌ Availability‍‍‍‌ Zones‌‍‌‍ are‍‌ interchangeable‍‌‌‍‌ terms‌‌ for‌ AWS‍‍‌ data‍ center‍‍‍‍‌ locations.‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‌‍‌‍‌‍‌‍‌‌‍‍‌‌‍‍‌‍‍‍‍‍‍‌‍‌‍‌‌‍‍‍‍‍‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‍‍‌‌‍‍‌‍‍‍‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‍‍‌‌‌‌‍‌‍‍‍‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‍‍‍‌‍‌‌‌‍‍‌‍‍‍‌‍‍‍‌‍‍‍‍‍‌‍‌  
-<details markdown=1><summary markdown='span'>Answer</summary>
+<details markdown=1><summary markdown='span'>Answer</summary>  
   Correct answer: C<br>
   **Rationale:**<br>
   This‌‍‍‍‌‍ is‍‍‌ correct.‍‌ AWS‌‌‍‍‍‍ Regions‍‌‌‍‍ are‍ geographic‍‍‍‍‍‍ areas‍‍ that‍‍ contain‌‍ multiple,‍‌‌‍‌‍ isolated‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‍‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‍‍‍‌‍‌‍‌‌‌‌‍‍‍‌‌‌‍‌‌‍‌‍‍‍‌‍‍‍‍‌‍ locations‌‍ known‍‌ as‍‍‌ Availability‍‌‍‍‌ Zones.‌‍‍ This‍‌‌‌‌ design‍‍‌‍ allows‌‌‌‌ for‍‌ high‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‍‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‌‌‍‌‌‍‍‌‌‌‍‍‌‍‌‌‌‍‌‌‍‍‍‍‍‍‍‍‌‍‌ availability‍‍‍‌ and‌ fault‍‌ tolerance‍ within‌‌‍‌‌ a‍‌‌ Region.‍‌‍‍‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‌‌‍‌‍‌‌‌‌‍‍‍‌‍‍‌‌‌‍‍‍‌‍‍‍‍‍‌‌‍‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‍‍‌‌‌‍‍‌‌‌‌‍‌‍‌‍‍‍‌‍‍‍‍‌‍‌‌‍‌‍‌‌‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‌‌‍‍‍‍‌‍‌‌‌‌‌‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‌‌‍  
@@ -1361,7 +1362,7 @@ Choose 1.
  B. Internet‍‍‍‌‌ Gateway  
  C. Security‍‍‌‌‌‌‌‍ Groups  
  D. Route‍‌‌‍‌‍‌ Tables  
-<details markdown=1><summary markdown='span'>Answer</summary>
+<details markdown=1><summary markdown='span'>Answer</summary>  
   Correct answer: C<br>
   **Rationale:**<br>
   Security‍‍‍‌‍‍‍ Groups‌‍‍‌ act‍‍‌ as‍ a‌ virtual‍‌‍ firewall‍ for‍‌‍ EC2‌‌‍‍‌‌‍‌ instances,‍‌‍‍‍ controlling‍‍‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‍‌‍‍‌‌‌‍‌‍‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‍‍‍‍‍‌‌‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‍‍‍‌‌‌‍‌‍‌‍‌‍‌‍‍‍‌‌‍‍‌‍‌‍‍‍‍‌‍‍‍ inbound‌‌ and‌‌ outbound‍‌‍ traffic‌‌ at the‍‌ instance‌‌‌‍‍ level.‌‍‍‌ They‌‍‍‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‍‌‍‍‌‌‌‍‌‍‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‍‍‍‍‍‌‌‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‍‌‌‍‌‌‍‌‍‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‍‍‍‌‌‌‍‌ operate‌‌ at‍ the‌ protocol‍‌‍ and‍‌ port‍‌‍‍ access‌‌‍‌ level,‌‍‍‌‍ making‍‌ them‌‍‌‍ the‌‌‌ primary‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‍‌‍‍‌‌‌‍‌‍‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‍‍‍‍‍‌‌‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‍‌‌‌‍‌‌‍‌‌‍‌‌‌‌‌‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‍ tool‍‌ for‍‌ controlling‌‍‌‍‌‌‍‌ traffic‌ to‌ and‌ from‍‌‌‌ instances‍‍‌‌ within‍‌‌‌ a‍‍‌ VPC.‌‌‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‌‍‌‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‍‌‍‍‌‌‌‍‌‍‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‍‍‍  
@@ -1375,7 +1376,7 @@ Choose 1.
  B. Amazon‍‍‍‌‌‌‌‍ ECS  
  C. AWS‌‌‍‍‍‍‍ Fargate  
  D. Amazon‌‌‍‍‍‌‍‍ EC2  
-<details markdown=1><summary markdown='span'>Answer</summary>
+<details markdown=1><summary markdown='span'>Answer</summary>  
   Correct answer: C<br>
   **Rationale:**<br>
   AWS‍‌‌‍‍‍‌ Fargate‌‍ is‌‍ the‍‌ correct‍‍‌ answer‍‌ as‍‌ it‍‌ allows‍‍‌ you‌ to‍‍ run‌‌‌ containerized‌‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‌‌‌‌‍‍‌‌‌‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‌‌‌ applications‍‍‍‍ without‍ managing‍ the‌‌ underlying‍‍‍‍‍‍‌ infrastructure.‍‍‍‌‌‍ It‍‌‌‌‌ provides‍‌‍‍ a‍‌ serverless‌‍‍‌‍‍ compute‌‍‍‌ engine‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‍‌‌‍‌‍‌‍‌‌‌‌‍‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‍‌‍‍ for‍ containers,‍‍‍‍ handling‍‌‌‌‍‍ the‌ provisioning‌‌‍‍ and‍ management‌‍‍‍‍ of‌‍ the‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‍‌‍‌‌‍‌‌‍‌‍‍‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‌‌‌‍‍‌‌ compute‍‌‌‍‌‍ resources.‌‌‍‌‌‍‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‍‍‍‌‍‌‍‌‍‍‍‌‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌ ‌‌‍‍‍‌‍‌‌‍‍‌‍‍‌‍‌‍‍‌‍‌‌‌‍‌‌‌‌‌‍‌‍‌‌‌‌‍ 
