@@ -1157,7 +1157,7 @@ When‍‌‌‌‌ you‍ upload‌‍ an‍‍‍‌ object‍‍ to‌‍‌�
 Amazon‌‌‍‌‌ S3‍‍‌‌‌ storage‍‌ classes‍‍‌‍ let‌‍ you‌‌ change‍‌‍‍ your‌‌‍ storage‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‍‌‌‌‌‍‍‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‍‌‍‌‍‍‍‍‌‌‌‍‍‌‌‌‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‍‍‍‍‍‌‌‌‍‌‌‍‍‌‌‌‌‌‍‍‌‍‍‌‌‍‍‌‌‌‍‌ tier‍‍‍‌‌ when‍‍‌‍‍‌‍ your‍‌‌ data‌‍‍ characteristics‌‍‌‍‌ change.‌‌‌‍ For‍‍ example,‌‍‍‍ if‍ you are‍ accessing‌‍ your‌‌‍ old‍ photos‌‌ infrequently,‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‌‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‌‍‌‌‌‌‍‍‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‍‌‍‌‍‍‍‍‌‌‌‍‍‌‌‌‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‍‌‌‍‌‍‍‌‍‍‍‌‍‌‍‍‍‌‍‌‍‌‌‍‌‍‌‍‍‍‌‍‌‍‌‌‌ you‍‌ might‍‍‍ want‍‍‍‍‌ to‍‍‌‍ change‍‍‍‌ the‍‌‍ storage‍‍ class‍‌ for the‍‌‌ photos‌ to‍‌ save‌‍‌‍ costs.‍‍  
 
 <img width="788" height="533" alt="image" src="https://github.com/user-attachments/assets/bacf1222-f1bb-4224-b378-bfcf2be7c94c" />
-<img width="788" height="523" alt="image" src="https://github.com/user-attachments/assets/0f61d635-0274-467a-a45a-8a6d0918cf3b" />
+<img width="788" height="524" alt="image" src="https://github.com/user-attachments/assets/a9482092-30b5-4973-97f0-429bbc0ad46a" />
 <img width="788" height="487" alt="image" src="https://github.com/user-attachments/assets/8faba1c3-7333-471b-86be-61ee77d6a5b8" />
 
 
