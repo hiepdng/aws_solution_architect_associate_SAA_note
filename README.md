@@ -1,12 +1,18 @@
 ## AWS Solution Architect Associate (SAA) Notes - Exam code SAA-C03
 
 [AWS Solutions Architect Learning Plan (Includes Labs)](https://skillbuilder.aws/learning-plan/EB6SVX4CTK/aws-solutions-architect-learning-plan-includes-labs/SAJSTUCC44)  
-- **Digital course:** AWS‍‍‌‍‍ Solutions‍‍‍‍ Architect‌‍‍‌‍ -‍‌‌‍‍ Fundamentals‍‌‌‌‌‌ of‍‌‍‌ Architecting‌‌‌‌‍‍‍ on‍‌‌ AWS‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‍‍‍‍‌‍‌‌‌‌‌‌‍‌‌‌‍‌‍‍‌‍‍‍‍‍‍‌‌‍‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‌‌‍‌‍‌‌‌‌‍‌‍‌‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‍‍‌‍‍‍‌‌‍‌‍‍‌‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‌‍‌‍‌‌‌‌‍‍‍‍‍‍‌‌‍‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‍‌‌‌‍‍‌‌‍‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‌‍‌‌‌‌‍‌‍‌‍‌
-- **AWS SimuLearn:** AWS SimuLearn: Cloud Computing Essentials
-- **AWS SimuLearn:** AWS SimuLearn: Cloud First Steps
-- **AWS SimuLearn:** AWS SimuLearn: Networking Concepts
-- **AWS SimuLearn:** AWS SimuLearn: Computing Solutions
-- **AWS SimuLearn:** AWS SimuLearn: Databases in Practice
+- **Digital course:** AWS‍‍‌‍‍ Solutions‍‍‍‍ Architect‌‍‍‌‍ -‍‌‌‍‍ Fundamentals‍‌‌‌‌‌ of‍‌‍‌ Architecting‌‌‌‌‍‍‍ on‍‌‌ AWS‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‍‍‍‍‌‍‌‌‌‌‌‌‍‌‌‌‍‌‍‍‌‍‍‍‍‍‍‌‌‍‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‌‌‍‌‍‌‌‌‌‍‌‍‌‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌  
+  ‍‌‍‍‌‍‍‍‌‌‍‌‍‍‌‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‍‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‌‍‌‍‌‌‌‌‍‍‍‍‍‍‌‌‍‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‍‌‌‌‍‍‌‌‍‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‌‍‌‌‌‌‍‌‍‌‍‌[Go to training](https://skillbuilder.aws/learn/ACYHAC5Q6K/aws-solutions-architect--fundamentals-of-architecting-on-aws/HNFECXKH8Q?parentId=SAJSTUCC44)  
+- **AWS SimuLearn:** AWS SimuLearn: Cloud Computing Essentials  
+  [Go to training](https://skillbuilder.aws/learn/JUV48NHGQY/aws-simulearn-cloud-computing-essentials/QB768XECES?parentId=SAJSTUCC44)  
+- **AWS SimuLearn:** AWS SimuLearn: Cloud First Steps  
+  [Go to training](https://skillbuilder.aws/learn/W94AYNMYDS/aws-simulearn-cloud-first-steps/B8K46VES8S?parentId=SAJSTUCC44)  
+- **AWS SimuLearn:** AWS SimuLearn: Networking Concepts  
+  [Go to training](https://skillbuilder.aws/learn/XCEMH2NXKJ/aws-simulearn-networking-concepts/QN5P4AJMUV?parentId=SAJSTUCC44)  
+- **AWS SimuLearn:** AWS SimuLearn: Computing Solutions  
+  [Go to training](https://skillbuilder.aws/learn/NZ6D7QYABD/aws-simulearn-computing-solutions/YQA9623D5T?parentId=SAJSTUCC44)  
+- **AWS SimuLearn:** AWS SimuLearn: Databases in Practice  
+  [Go to training](https://skillbuilder.aws/learn/6VTV7UQ6CY/aws-simulearn-databases-in-practice/3M6ZTC32MX?parentId=SAJSTUCC44)  
 - **Digital course (Subscription):** AWS Solutions Architect - Fundamentals of Security on AWS
 - **AWS SimuLearn:** AWS SimuLearn: Core Security Concepts  
   [Go to training](https://skillbuilder.aws/learn/3KYWQBTSTV/aws-simulearn-core-security-concepts/Q29T2DWZPK?parentId=SAJSTUCC44)
