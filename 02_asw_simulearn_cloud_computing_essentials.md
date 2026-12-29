@@ -72,11 +72,66 @@ Test access to the webpage hosted on Amazon S3.
   References  
   https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteEndpoints.html  
 
+- **what is the disadvantage of running a static website on aws s3?**  
+  Thank you for your question. Please note the following limitations of an Amazon S3 static website: 1. Amazon S3 does not support server-side scripting such as PHP, JSP, or ASP.NET, so only static content and client-side scripts can be used. 2. Amazon S3 website endpoints do not support HTTPS. To use HTTPS, you may use Amazon CloudFront. 3. Website endpoints support only publicly readable content, and only GET and HEAD requests on objects. 4. Hosting the bucket publicly requires turning off Block Public Access settings, so the use of Amazon CloudFront with origin access control is recommended instead.  
+  References  
+  https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html  
+  https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteEndpoints.html  
+  https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-management.html  
+
+- **Does it cost for the traffic to aws S3 static web?**  
+  Thank you for your question. Yes, traffic to an Amazon S3 static website incurs charges. You are charged for the Amazon S3 storage required to store the site assets, such as HTML files, images, JavaScript files, CSS files, videos, and audio files. Bandwidth charges depend on the actual site traffic, specifically the number of bytes delivered to website visitors in the HTTP responses. In addition, charges are based on the number of requests for your data and the amount of data transferred. Small websites with few visitors have minimal hosting costs, while popular websites serving large videos and images incur higher bandwidth charges. If you use Amazon CloudFront, charges are based on the number of requests, the number of edge locations used, and the amount of data transferred. Please refer to Amazon S3 Pricing for full details.
+  References  
+  https://docs.aws.amazon.com/whitepapers/latest/build-static-websites-aws/use-amazon-s3-website-hosting-to-host-without-a-single-web-server.html  
+ https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/getting-started.html  
 
 
 
+<br>
+
+##### AWS S3 Features:
+##### AWS S3 classes:
+<img width="990" height="504" alt="image" src="https://github.com/user-attachments/assets/867e408f-9d15-46dd-b87c-7ba25bd3dcaa" />
+
+#####  ASAWS S3 Management tools for granular data control
+<img width="1015" height="538" alt="image" src="https://github.com/user-attachments/assets/06419142-7fa4-4359-9aec-fc347a2d3068" />
+
+##### Query-n-place services for analytics, Versioning
+<img width="1026" height="547" alt="image" src="https://github.com/user-attachments/assets/2eb169a3-48f9-4e01-b92f-3e78f9e7955b" />
+
+#### AWS S3 Access Management
+##### Access Management
+<img width="1026" height="547" alt="image" src="https://github.com/user-attachments/assets/a71dc2d6-ef91-4af6-b4c2-b7a69a42ba45" />
+##### Resource-based Policies
+<img width="1020" height="557" alt="image" src="https://github.com/user-attachments/assets/c5ab825c-05e5-4b3b-8860-9e1c67bfc16d" />
+##### User Policies
+<img width="1020" height="557" alt="image" src="https://github.com/user-attachments/assets/90143b3c-21de-4b4a-8941-f0f2c3fb9cd6" />
 
 
+
+#### Solution Request
+Improve website reliability by migrating to Amazon S3 static website hosting.  
+- **Step 1:**  
+  Amazon S3 provides storage and retrieval of any amount of data from anywhere on the web.  
+- **Step 2**  
+  In Amazon S3, data is stored as objects (files and their associated metadata) within containers called buckets.  
+- **Step 3**  
+  This solution uses an S3 bucket to host a static website, capable of handling unlimited traffic volumes cost-effectively, removing the need for traditional web server management.  
+- **Step 4**  
+  The S3 bucket stores both the HTML file and supporting assets (such as client-side scripts and style sheets) required for website functionality. Any S3 bucket can be enabled for static website hosting.  
+- **Step 5**  
+  When configured for website hosting, the S3 bucket receives a dedicated URL. Requests to this URL prompt Amazon S3 to serve the bucket's designated root object (typically the main HTML file).  
+- **Step 6**  
+  Access to the S3 bucket and its contents is controlled through permissions, which are defined in a bucket policy.  
+- **Step 7**  
+  A bucket policy, written in JSON format, specifies who can access the bucket and what operations they can perform.  
+- **Step 8**  
+  JSON is a standardized data format that's both human-readable and machine-readable, widely used across AWS services and applications.  
+- **Step 9**  
+  When city residents access the web portal for beach wave information, their browsers send GET requests to the static webpage's URL, which serves the index.html root object.  
+- **Step 10**  
+  The root object can be renamed from index.html to waves.html, with S3 bucket settings updated accordingly to reference the new filename.  
+  
 
 
 
