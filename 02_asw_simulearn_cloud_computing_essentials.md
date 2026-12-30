@@ -1,5 +1,6 @@
 <img width="1138" height="685" alt="image" src="https://github.com/user-attachments/assets/8a4c6b43-9ab0-42c2-ab38-11fbe85e13ec" />  
 
+## Learn
 
 The web team wants a solution to improve the reliability of their beach wave conditions page.  
 
@@ -107,8 +108,6 @@ Test access to the webpage hosted on Amazon S3.
 ##### User Policies
 <img width="1020" height="557" alt="image" src="https://github.com/user-attachments/assets/90143b3c-21de-4b4a-8941-f0f2c3fb9cd6" />
 
-
-
 #### Solution Request
 Improve website reliability by migrating to Amazon S3 static website hosting.  
 - **Step 1:**  
@@ -131,7 +130,18 @@ Improve website reliability by migrating to Amazon S3 static website hosting.
   When city residents access the web portal for beach wave information, their browsers send GET requests to the static webpage's URL, which serves the index.html root object.  
 - **Step 10**  
   The root object can be renamed from index.html to waves.html, with S3 bucket settings updated accordingly to reference the new filename.  
-  
+
+
+<br>
+
+
+## Practice
+
+<img width="1001" height="596" alt="image" src="https://github.com/user-attachments/assets/fe9640a7-4d45-48d8-832f-eb87e62d209e" />
+
+## DIY
+<img width="1001" height="596" alt="image" src="https://github.com/user-attachments/assets/16c5810a-86e4-434a-ac67-6682f0bd8ef9" />
+
 
 
 
