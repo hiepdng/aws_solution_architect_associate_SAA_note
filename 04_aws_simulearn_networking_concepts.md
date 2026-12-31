@@ -1,5 +1,5 @@
 # AWS SimuLearn: Networking Concepts
-## Clearn
+## Clean
 <img width="1076" height="635" alt="image" src="https://github.com/user-attachments/assets/2aeb1608-6afe-48fa-97af-3e20b8d4f7bf" />
 
 <img width="1023" height="621" alt="image" src="https://github.com/user-attachments/assets/41b81773-4e9d-4aaf-b2f5-6a95ddf810a9" />
