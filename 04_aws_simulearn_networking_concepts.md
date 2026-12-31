@@ -82,7 +82,8 @@ In this practice lab, you will:
   1.In the left navigation pane, click Instances.  
   2.In the Instances section, choose the checkbox to select the Web Server instance.  
   3.Below that section, on the Details tab, under Public IPv4 address, click the copy icon to copy the provided address.  
-  - The public IP addresses in your practice lab will not match what is displayed in the screenshot examples.  
+  - The public IP addresses in your practice lab will not match what is displayed in the screenshot examples.
+  
   4.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/320e865a-95da-4a35-9737-6555cec4e49d" />
