@@ -90,7 +90,8 @@ In this practice lab, you will:
 
 - **Step 4**  
   1.In a new browser tab (or window) address bar, paste the IP address that you just copied and press Enter.  
-  - After about a minute, a site timeout message should appear.  
+  - After about a minute, a site timeout message should appear.
+  
   2.To solve this issue, return to the Amazon EC2 console browser tab (not shown).  
   3.Go to the next step.  
 
@@ -123,7 +124,8 @@ In this practice lab, you will:
   1.In the Route tables section, choose RouteTable2.  
   2.Below that section, click the Routes tab.  
   3.Review the two route table entries.  
-  - One route sends local traffic to the local network only. The other route sends all other traffic to the internet through a NAT gateway.  
+  - One route sends local traffic to the local network only. The other route sends all other traffic to the internet through a NAT gateway.
+
   4.Click Edit routes.  
   5.Go to the next step.  
     
@@ -132,6 +134,7 @@ In this practice lab, you will:
 - **Step 9**  
   1.To delete the NAT gateway from the route table, click Remove.  
   - By removing this route, the instances in this subnet can no longer connect to external services.  
+
   2.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/6a7ac9d6-8a81-42b0-9144-94bc82c56658" />
@@ -149,6 +152,7 @@ In this practice lab, you will:
 - **Step 11**  
   1.On the Routes tab, under Target, review the new internet gateway association.  
   - The subnet is now reachable from the internet.  
+
   2.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/de809143-e0a9-473d-9216-84f347aa3f11" />
@@ -163,9 +167,9 @@ In this practice lab, you will:
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/3172bdbe-9566-42a6-af69-02c7a8d19e85" />
 
 - **Step 13**  
-  1.In the Details section, review the security group details.
-  2.On the Inbound rules tab, click Edit inbound rules.
-  3.Go to the next step.
+  1.In the Details section, review the security group details.  
+  2.On the Inbound rules tab, click Edit inbound rules.  
+  3.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/9bc130ba-a8f3-441a-8660-d36e64020b17" />
 
@@ -176,11 +180,13 @@ In this practice lab, you will:
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/1f2d8eca-571b-4971-bbb4-9c48d3298d6a" />
 
 - **Step 15**  
-  1.For Type, on the dropdown list, scroll down to see the various available predefined protocols.
-  - Note the MYSQL/Aurora protocol, which you must use in the upcoming DIY section of this solution.
-  2.Choose HTTP.
-  - Make sure you did not choose HTTPS.
-  3.Go to the next step.
+  1.For Type, on the dropdown list, scroll down to see the various available predefined protocols.  
+  - Note the MYSQL/Aurora protocol, which you must use in the upcoming DIY section of this solution.  
+
+  2.Choose HTTP.  
+  - Make sure you did not choose HTTPS.  
+
+  3.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/565ab5c0-10aa-4769-bd82-d72646c1fef0" />
 
@@ -188,21 +194,24 @@ In this practice lab, you will:
   1.For Source, choose Anywhere-IPv4.  
   - In the upcoming DIY section, you must use the Source search box to find the needed security group.  
   - Note the recommended setting in the warning alert (not shown).  
+
   2.Click Save rules.  
   3.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/3b772f65-f1f5-4ca8-96cb-9dc2ca41bd80" />
 
 - **Step 17**  
-  1.In the success alert, review the message.
-  2.On the tab ribbon, click Outbound rules.
-  3.Go to the next step.
+  1.In the success alert, review the message.  
+  2.On the tab ribbon, click Outbound rules.  
+  3.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/f616efae-7298-401a-b359-4690871e6742" />
 
 - **Step 18**  
   1.Review to see that existing outbound rules exist that allow traffic on port 80, 443, and 3306.  
   - MySQL databases typically use port 3306.  
+
+
   2.Click Edit outbound rules.  
   3.Go to the next step.  
 
@@ -228,7 +237,8 @@ In this practice lab, you will:
   1.In the Instances section, choose the checkbox to select the Web Server instance.  
   2.Below that section, click the Networking tab.  
   3.Under Public IPv4 address, click the copy icon to copy the provided address.  
-  - The page will not load if you click the open address text link.  
+  - The page will not load if you click the open address text link.
+
   4.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/dcbb9daa-de60-4bd4-846d-8b1a390fa77e" />
@@ -236,12 +246,15 @@ In this practice lab, you will:
 - **Step 22**  
   1.In a new browser tab (or window) address bar, paste the instance IP address that you just copied and press Enter.  
   - Make sure you use HTTP, not HTTPS.  
-  - The address will look like an IP address (for example: http://11.22.33.44).  
+  - The address will look like an IP address (for example: http://11.22.33.44).
+
   2.Review the diagram that loads from the public IP address.  
   3.Review the connection from the internet to the web server.  
-  - A connection should be established.  
+  - A connection should be established.
+
   4.Review the connection from the web server to the database (DB server).  
-  - The connection should display as failed.  
+  - The connection should display as failed.
+
   5.Go to the next step.  
 
   <img width="1147" height="740" alt="image" src="https://github.com/user-attachments/assets/f166cd4b-a99b-44f9-8eca-1a01a4565a79" />
