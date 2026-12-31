@@ -265,7 +265,8 @@ In this practice lab, you will:
   <img width="2232" height="1440" alt="image" src="https://github.com/user-attachments/assets/3226359c-cac8-4a25-98be-788a2b5236b1" />
 
 
- 
+ <img width="1049" height="464" alt="image" src="https://github.com/user-attachments/assets/c9ca0be7-8364-4d65-88a4-da3df0b7af8b" />
+
 
 
 
